@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q1</title>
+    <style>
+        body{
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(yellow,red,orange,chocolate);
+            background-size: 600% 600%;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            animation: gd,10s,ease,infinite;
+        }
+        @keyframes gd {
+            0%,100%{
+                background-position: 0% 50%;
+            }
+            50%{
+                background-position: 100%;
+            }
+        }
+        .container{
+            box-shadow: 0 10px 60px rgb(43, 39, 39);
+            border-radius: 30px;
+            max-width: 100%;
+            margin: auto;
+            padding: 20px;
+        }
+        h2{
+            text-align: center;
+            color: darkblue;
+        }
+
+        table{
+            width: 100%;
+            text-align: center;
+            border-collapse: collapse;
+        }
+        td{
+            padding: 20px;
+        }
+        td::before{
+            content: "📌";
+        }
+        thead{
+            
+            background-color: rgb(252, 68, 77);
+            
+        }
+        th{
+            padding: 15px;
+            border-radius: 20px;
+        }
+        tbody tr:nth-child(even){
+            background-color: rgb(63, 240, 116);
+            
+        }
+        table:hover{
+            cursor: pointer;
+
+        }
+        td:hover{
+            font-style: italic;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: blueviolet;
+            transition: 2s ease;
+            /*transform: scale(1.3);
+            /*transform: perspective(150px)rotateY(360deg);*/
+            transform: translate(30px,30px);
+        }
+    
+    </style>
+</head>
+<body>
+    <h2>Employee Details</h2>
+    <div class="container">
+        <table>
+            <thead>
+             <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Department</th>
+                <th>Salary</th>
+             </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Yogi</td>
+                    <td>21</td>
+                    <td>IT</td>
+                    <td>20000</td>
+                </tr>
+                <tr>
+                    <td>Raj</td>
+                    <td>22</td>
+                    <td>Sales</td>
+                    <td>25000</td>
+                </tr>
+                <tr>
+                    <td>Tom</td>
+                    <td>25</td>
+                    <td>Hr</td>
+                    <td>30000</td>
+                </tr>
+                <tr>
+                    <td>Joy</td>
+                    <td>23</td>
+                    <td>Tele Com</td>
+                    <td>15000</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
